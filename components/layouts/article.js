@@ -9,7 +9,7 @@ const variants = {
 }
 
 const Layout = ({ children, title }) => {
-  const t = `${title} - Yuxinz`
+  const pageTitle = `${title} - Shizhen Zhang`
   return (
     <motion.article
       initial="hidden"
@@ -22,9 +22,9 @@ const Layout = ({ children, title }) => {
       <>
         {title && (
           <Head>
-            <title>{t}</title>
-            <meta name="twitter:title" content={t} />
-            <meta property="og:title" content={t} />
+            <title>{pageTitle}</title>
+            <meta name="twitter:title" content={pageTitle} />
+            <meta property="og:title" content={pageTitle} key="og:title" />
           </Head>
         )}
         {children}

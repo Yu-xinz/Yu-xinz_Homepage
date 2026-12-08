@@ -6,17 +6,19 @@ import { Global } from '@emotion/react';
 export const GridItem = ({ children, href, title, thumbnail }) => (
   <LinkBox cursor="pointer" w="100%">
     <Flex align="flex-start">
-      <Image
-        src={thumbnail}
-        alt={title}
-        className="grid-item-thumbnail"
-        placeholder="blur"
-        loading="lazy"
-        width={160}
-        height={160}
-        style={{ borderRadius: '12px' }}
-      />
-      <Box ml={4} textAlign="left"> {}
+      {thumbnail && (
+        <Image
+          src={thumbnail}
+          alt={title}
+          className="grid-item-thumbnail"
+          placeholder="blur"
+          loading="lazy"
+          width={160}
+          height={160}
+          style={{ borderRadius: '12px' }}
+        />
+      )}
+      <Box ml={thumbnail ? 4 : 0} textAlign="left">
         <LinkOverlay href={href} target="_blank">
           <Text fontSize={16} style={{ fontWeight: 'bold' }}>{title}</Text>
         </LinkOverlay>

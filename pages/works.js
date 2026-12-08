@@ -10,7 +10,7 @@ import thumbUPinch from '../public/images/publications/UPinch.png'
 import thumbMediMate from '../public/images/publications/MediMate.png'
 
 const Works = () => (
-  <Layout title="Works">
+  <Layout title="Publications">
     <Container maxWidth="1080px" mt={6} mb={6}>
       <Heading as="h3" fontSize={20} mb={4}>
         Publications
@@ -71,7 +71,7 @@ const Works = () => (
             color="inherit"
             fontWeight="bold"
           >
-            Shizhen Zhang
+            Shizhen Zhang*
           </Link>
           ,&nbsp;
           <Link
@@ -81,7 +81,7 @@ const Works = () => (
             target="_blank"
             color="inherit"
           >
-            Shengxin Li
+            Shengxin Li*
           </Link>
           ,&nbsp;
           <Link
@@ -95,7 +95,9 @@ const Works = () => (
           </Link>
 
           <br />
-          TVCG 2025
+          UIST 2025
+          <br />
+          * Equal contribution
         </GridItem>
 
         <GridItem
@@ -203,7 +205,7 @@ const Works = () => (
           >
             Shizhen Zhang
           </Link>
-          , Xiaofeng Dou&nbsp;
+          , Xiaofeng Dou,&nbsp;
           <Link
             as={NextLink}
             href="https://andy-xingbowang.com/"
@@ -286,6 +288,16 @@ const Works = () => (
 
           <br />
           Chinese CHI 2024 (Best Paper Award)
+        </GridItem>
+
+        <GridItem
+          href="https://doi.org/10.1145/3830397.3841853"
+          title="Ideaverse: Structuring and Steering Design Brainstorming with a Multi-Agent LLM System"
+        >
+          Chaoran Wu, Shenghan Gao, Linjia Liu, Ziyu Zhou, Yang Ouyang,{' '}
+          <strong>Shizhen Zhang</strong>, Yuheng Shao, Yanjun Zhou, Quan Li
+          <br />
+          UIST 2026 Adjunct (Poster)
         </GridItem>
 
       </SimpleGrid>

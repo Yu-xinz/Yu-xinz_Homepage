@@ -6,9 +6,10 @@ import {
   Box,
   SimpleGrid,
   Button,
+  Text,
   useColorModeValue
 } from '@chakra-ui/react'
-import { ChevronRightIcon, Text } from '@chakra-ui/icons'
+import { ChevronRightIcon } from '@chakra-ui/icons'
 import Paragraph from '../components/paragraph'
 import { BioSection, BioYear, Description, SmallText } from '../components/bio'
 import Layout from '../components/layouts/article'
@@ -52,7 +53,7 @@ const Home = () => (
           <Heading as="h2" variant="page-title">
             Shizhen Zhang
           </Heading>
-          <p>1st year M.S. student</p>
+          <p>M.S. student in Computer Science</p>
         </Box>
         <Box
           flexShrink={0}
@@ -85,7 +86,7 @@ const Home = () => (
           I
         </Heading>
         <Paragraph>
-          I&apos;m Shizhen Zhang, a 1st year M.S. in Computer Science student at the&nbsp;
+          I&apos;m Shizhen Zhang, an M.S. student in Computer Science at the&nbsp;
           <Link
             as={NextLink}
             href="https://www.mccormick.northwestern.edu/"
@@ -128,19 +129,19 @@ const Home = () => (
             passHref
             target="_blank"
           >
-            Li Quan
+            Quan Li
           </Link>
-          . I&apos;m currently looking for some exciting research opportunities where I can learn, contribute, and grow as a researcher in a collaborative environment!
+          .
         </Paragraph>
 
         <br />
 
         <Paragraph>
-          My research interests are centered around&nbsp;
+          My research in&nbsp;
           <span style={{ fontWeight: 'bold' }}>
             Human-Computer Interaction
           </span>
-          &nbsp;(HCI), with a particular focus on designing Virtual and Mixed Reality experiences and accessibility-oriented applications. I am passionate about exploring how technology can be made more intuitive, inclusive, and enjoyable, aiming to bridge the gap between complex systems and the diverse needs of users. Through thoughtful design and experimentation, I hope to contribute to creating tools and experiences that truly enhance people’s interaction with technology.
+          &nbsp;(HCI) focuses on mixed reality and accessible interaction. My projects include mixed-reality communication support for adults with ADHD and an LLM-based rehearsal tool for patient-centered medical explanations.
         </Paragraph>
 
 
@@ -160,14 +161,14 @@ const Home = () => (
           <BioYear>2021 - 2025</BioYear>
           <Description>
             <Text as="span" fontWeight="bold">ShanghaiTech University</Text> <br />
-            <SmallText>B.Eng student</SmallText>
+            <SmallText>B.Eng.</SmallText>
           </Description>
         </BioSection>
         <BioSection>
-          <BioYear>Currently</BioYear>
+          <BioYear>Sep. 2025–Present</BioYear>
           <Description>
             <Text as="span" fontWeight="bold">Northwestern University</Text> <br />
-            <SmallText>M.S student</SmallText>
+            <SmallText>M.S. in Computer Science</SmallText>
           </Description>
         </BioSection>
       </Section>
@@ -232,7 +233,7 @@ const Home = () => (
               color="inherit"
               fontWeight="bold"
             >
-              Shizhen Zhang
+              Shizhen Zhang*
             </Link>
             ,&nbsp;
             <Link
@@ -242,7 +243,7 @@ const Home = () => (
               target="_blank"
               color="inherit"
             >
-              Shengxin Li
+              Shengxin Li*
             </Link>
             ,&nbsp;
             <Link
@@ -257,6 +258,8 @@ const Home = () => (
 
             <br />
             UIST 2025
+            <br />
+            * Equal contribution
           </GridItem>
 
           <GridItem
@@ -364,7 +367,7 @@ const Home = () => (
             >
               Shizhen Zhang
             </Link>
-            , Xiaofeng Dou&nbsp;
+            , Xiaofeng Dou,&nbsp;
             <Link
               as={NextLink}
               href="https://andy-xingbowang.com/"

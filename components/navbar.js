@@ -18,6 +18,9 @@ import {
 import { HamburgerIcon } from '@chakra-ui/icons'
 import ThemeToggleButton from './theme-toggle-button'
 
+const emailHref = 'mailto:shizhenzhang2027@u.northwestern.edu'
+const cvHref = '/images/Shizhen_Zhang_CV.pdf'
+
 const LinkItem = ({ href, path, target, children, ...props }) => {
   const active = path === href
   const inactiveColor = useColorModeValue('gray.800', 'whiteAlpha.900')
@@ -83,14 +86,15 @@ const Navbar = props => {
             <strong>Publications</strong>
           </LinkItem>
 
-          <LinkItem href="mailto:shizhenzhang2027@u.northwestern.edu" path={path}>
+          <LinkItem href={emailHref} path={path}>
             <strong>Email</strong>
           </LinkItem>
 
           <LinkItem
-            href="/images/Shizhen_Zhang_CV.pdf"
+            href={cvHref}
             path={path}
             target="_blank"
+            rel="noopener noreferrer"
           >
             <strong>CV</strong>
           </LinkItem>
@@ -106,14 +110,20 @@ const Navbar = props => {
                 as={IconButton}
                 icon={<HamburgerIcon />}
                 variant="outline"
-                aria-label="Options"
+                aria-label="Navigation menu"
               />
               <MenuList>
                 <MenuItem as={MenuLink} href="/">
                   About
                 </MenuItem>
                 <MenuItem as={MenuLink} href="/works">
-                  Works
+                  Publications
+                </MenuItem>
+                <MenuItem as="a" href={emailHref}>
+                  Email
+                </MenuItem>
+                <MenuItem as="a" href={cvHref} target="_blank" rel="noopener noreferrer">
+                  CV
                 </MenuItem>
               </MenuList>
             </Menu>
