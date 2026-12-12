@@ -6,12 +6,14 @@ import thumbPatterns from '../public/images/publications/DesignPatterns.png'
 import thumbUnderstood from '../public/images/publications/Understood.png'
 import thumbUPinch from '../public/images/publications/UPinch.png'
 import thumbMediMate from '../public/images/publications/MediMate.png'
+import thumbIdeaverse from '../public/images/publications/Ideaverse.png'
 
 const PublicationCards = () => (
   <>
     <GridItem
       href="https://doi.org/10.1145/3830397.3841853"
       title="Ideaverse: Structuring and Steering Design Brainstorming with a Multi-Agent LLM System"
+      thumbnail={thumbIdeaverse}
     >
       Chaoran Wu, Shenghan Gao, Linjia Liu, Ziyu Zhou, Yang Ouyang,{' '}
       <strong>Shizhen Zhang</strong>, Yuheng Shao, Yanjun Zhou, Quan Li
